@@ -59,7 +59,7 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Roy-Cheong/AIStudyPlanner.git
+git clone https://github.com/zherl25/AI-Study-Planner.git
 cd AIStudyPlanner
 ```
 
@@ -89,7 +89,7 @@ hf_abc123yourkey
 
 ## 👨‍💻 Author
 
-Made with ☕ + 💻 by **Roy Cheong**
+Made with ☕ + 💻 by **Zher Lim**
 > Learning through building & shipping projects, one app at a time.
 
 ---
